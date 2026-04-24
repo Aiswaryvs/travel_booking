@@ -1,0 +1,15 @@
+[
+  {
+    "doctype": "Dashboard Chart",
+    "name": "Travel Bookings by Status",
+    "chart_name": "Travel Bookings by Status",
+    "chart_type": "Group By",
+    "document_type": "Travel Booking",
+    "group_by_based_on": "status",
+    "group_by_type": "Count",
+    "type": "Donut",
+    "is_public": 1,
+    "timeseries": 0,
+    "filters_json": "[]"
+  }
+]

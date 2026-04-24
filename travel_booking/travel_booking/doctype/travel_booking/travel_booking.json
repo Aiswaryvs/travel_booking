@@ -1,0 +1,161 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "naming_series:",
+  "creation": "2026-04-24 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "customer",
+    "booking_date",
+    "travel_start_date",
+    "travel_end_date",
+    "destination",
+    "status",
+    "section_break_items",
+    "booking_items",
+    "section_break_totals",
+    "total_amount",
+    "advance_paid",
+    "balance_amount",
+    "_confirmation_email_sent"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "TB-.YYYY.-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "booking_date",
+      "fieldtype": "Date",
+      "label": "Booking Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "travel_start_date",
+      "fieldtype": "Date",
+      "label": "Travel Start Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "travel_end_date",
+      "fieldtype": "Date",
+      "label": "Travel End Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "destination",
+      "fieldtype": "Data",
+      "label": "Destination",
+      "reqd": 1
+    },
+    {
+      "default": "Draft",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nConfirmed\nCompleted\nCancelled",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_items",
+      "fieldtype": "Section Break",
+      "label": "Booking Items"
+    },
+    {
+      "fieldname": "booking_items",
+      "fieldtype": "Table",
+      "label": "Booking Items",
+      "options": "Booking Item",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_totals",
+      "fieldtype": "Section Break",
+      "label": "Totals"
+    },
+    {
+      "fieldname": "total_amount",
+      "fieldtype": "Currency",
+      "label": "Total Amount",
+      "read_only": 1
+    },
+    {
+      "fieldname": "advance_paid",
+      "fieldtype": "Currency",
+      "label": "Advance Paid"
+    },
+    {
+      "fieldname": "balance_amount",
+      "fieldtype": "Currency",
+      "label": "Balance Amount",
+      "read_only": 1
+    },
+    {
+  "fieldname": "_confirmation_email_sent",
+  "fieldtype": "Check",
+  "hidden": 1,
+  "label": "Confirmation Email Sent",
+  "read_only": 1
+}
+  ],
+  "is_submittable": 1,
+  "links": [],
+  "modified": "2026-04-24 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Travel Booking",
+  "name": "Travel Booking",
+  "naming_rule": "By \"Naming Series\" field",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "submit": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Manager",
+      "share": 1,
+      "submit": 1,
+      "write": 1
+    },
+    {
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Accounts",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}

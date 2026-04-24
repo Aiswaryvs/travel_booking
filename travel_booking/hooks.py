@@ -247,3 +247,24 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+fixtures = [
+    {
+        "dt": "Workflow",
+        "filters": [
+            ["workflow_name", "=", "Travel Booking Workflow"]
+        ]
+    },
+    {
+        "dt": "Dashboard Chart",
+        "filters": [
+            ["name", "=", "Travel Bookings by Status"]
+        ]
+    }
+]
+
+doc_events = {
+    "Travel Booking": {
+        "on_update": "travel_booking.travel_booking.events.travel_booking_on_update"
+    }
+}
